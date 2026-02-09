@@ -1,2 +1,17 @@
-# customer-segmentation-ml
-Developed a customer segmentation model using K-Means to analyze income and spending patterns. Implemented data preprocessing and built a Streamlit app for real-time customer prediction and visualization.
+# Customer Segmentation End-to-End ML Project
+
+This project uses Machine Learning to segment customers based on income and spending patterns.
+
+## Tech Used
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+
+## Features
+- Data preprocessing
+- K-Means clustering
+- Customer prediction
+- Interactive deployment app
+
+Dataset is too large to upload on GitHub. Please download it from Kaggle / source link.
